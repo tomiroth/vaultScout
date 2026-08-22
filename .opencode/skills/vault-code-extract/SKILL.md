@@ -12,6 +12,7 @@ Find code snippets in vault notes, display them, and copy to the clipboard:
 - Display each snippet with its JD ID, note path, and language
 - Copy a single snippet to the clipboard automatically
 - Offer a choice when multiple snippets are found
+- Log every search query and copied snippet to a history file
 
 ## When to use me
 
@@ -40,7 +41,14 @@ Find code snippets in vault notes, display them, and copy to the clipboard:
      printf '%s' "<code>" | $CLIPBOARD_CMD
      ```
    - **Multiple snippets**: ask which one to copy — only offer snippets already displayed
-7. If no code is found in the vault, search the internet per the AGENTS.md fallback rules
+7. Log the entry to `.opencode/search-history.log` using the bundled script:
+   ```sh
+   printf '%s' "<code>" | .opencode/skills/vault-code-extract/log-history.sh "<query>" "<source_note_path>" "<language>"
+   ```
+   Run this after every successful copy (single or user-selected). The script
+   appends a YAML-delimited entry with timestamp, query, source path, and the
+   code snippet.
+8. If no code is found in the vault, search the internet per the AGENTS.md fallback rules
 
 ## Clipboard
 

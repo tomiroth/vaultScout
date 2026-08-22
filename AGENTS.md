@@ -142,6 +142,12 @@ When you find example code, output it in your response. Then:
    using the `$CLIPBOARD_CMD` command (defaults to `wl-copy`).
 2. If there are multiple examples, ask which one I'd like copied — but only
    offer examples you've already displayed.
+3. After copying, log the entry by piping the snippet to the history script:
+   ```sh
+   printf '%s' "<code>" | .opencode/skills/vault-code-extract/log-history.sh "<query>" "<source_note_path>" "<language>"
+   ```
+   This appends a timestamped record (query + snippet + source) to
+   `.opencode/search-history.log`.
 
 ### Vault miss → internet fallback
 
