@@ -1,2 +1,5 @@
 # Search/copy history log (vault code extraction)
 .opencode/search-history.log
+
+# Environment files (contain secrets — never commit)
+.env-key
