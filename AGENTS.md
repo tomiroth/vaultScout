@@ -124,6 +124,13 @@ prefix (e.g. `15.`) to filter results.
 For non-search tasks (creating notes, editing code, organizing tags),
 proceed directly without searching first.
 
+### `--v` flag — skip vault search
+
+If my prompt contains `--v`, do **not** search the vault. Go straight to
+the internet search (see "Vault miss → internet fallback" below) and apply
+the same example-code rules. Ignore the `--v` token itself when you build
+the search query.
+
 ### Creating notes
 
 When creating a note, assign a JD ID following the Johnny.Decimal system:
