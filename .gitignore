@@ -3,3 +3,6 @@
 
 # Environment files (contain secrets — never commit)
 .env-key
+
+# Local symlink to the Obsidian vault (machine-specific)
+vault
