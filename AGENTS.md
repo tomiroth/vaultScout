@@ -55,6 +55,9 @@ The vault itself *is* the JDex — one note per ID. Notes may contain:
 
 The MCP server exposes 14 tools. Use them by adding `use obsidian` to your prompts.
 
+In Pi, these tools are exposed with the `mcp__obsidian__<tool>` naming scheme
+(for example, `mcp__obsidian__obsidian_search_notes`).
+
 ### Reading
 
 | Tool | Description |
