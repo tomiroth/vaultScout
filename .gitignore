@@ -6,3 +6,4 @@
 
 # Local symlink to the Obsidian vault (machine-specific)
 vault
+.env
